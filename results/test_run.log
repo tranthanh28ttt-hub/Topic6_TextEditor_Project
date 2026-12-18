@@ -1,0 +1,55 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_01_set_get (test_topic6.TestTopic6.test_01_set_get) ... ok
+/usr/lib/python3.13/unittest/suite.py:107: ResourceWarning: unclosed file <_io.TextIOWrapper name=5 encoding='UTF-8'>
+  for index, test in enumerate(self):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/suite.py:107: ResourceWarning: unclosed file <_io.TextIOWrapper name=6 encoding='UTF-8'>
+  for index, test in enumerate(self):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/suite.py:107: ResourceWarning: unclosed file <_io.TextIOWrapper name=8 encoding='UTF-8'>
+  for index, test in enumerate(self):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+test_02_insert (test_topic6.TestTopic6.test_02_insert) ... ok
+test_03_delete (test_topic6.TestTopic6.test_03_delete) ... ok
+test_04_undo_insert (test_topic6.TestTopic6.test_04_undo_insert) ... ok
+test_05_redo_insert (test_topic6.TestTopic6.test_05_redo_insert) ... ok
+test_06_replace (test_topic6.TestTopic6.test_06_replace) ... ok
+test_07_brackets_ok (test_topic6.TestTopic6.test_07_brackets_ok) ... ok
+test_08_brackets_bad (test_topic6.TestTopic6.test_08_brackets_bad) ... ok
+test_09_calc_precedence (test_topic6.TestTopic6.test_09_calc_precedence) ... ok
+test_10_calc_power_right_associative (test_topic6.TestTopic6.test_10_calc_power_right_associative) ... ok
+test_11_calc_function (test_topic6.TestTopic6.test_11_calc_function) ... ok
+test_12_python_baseline (test_topic6.TestTopic6.test_12_python_baseline) ... ok
+test_13_variable (test_topic6.TestTopic6.test_13_variable) ... ok
+test_14_division_by_zero (test_topic6.TestTopic6.test_14_division_by_zero) ... ok
+test_15_unknown_variable (test_topic6.TestTopic6.test_15_unknown_variable) ... ok
+test_16_empty_replace (test_topic6.TestTopic6.test_16_empty_replace) ... ok
+test_17_insert_out_of_range (test_topic6.TestTopic6.test_17_insert_out_of_range) ... ok
+test_18_delete_out_of_range (test_topic6.TestTopic6.test_18_delete_out_of_range) ... ok
+test_19_bracket_empty (test_topic6.TestTopic6.test_19_bracket_empty) ... ok
+test_20_python_postfix (test_topic6.TestTopic6.test_20_python_postfix) ... ok
+test_21_python_function (test_topic6.TestTopic6.test_21_python_function) ... ok
+test_22_python_variable (test_topic6.TestTopic6.test_22_python_variable) ... ok
+/usr/lib/python3.13/unittest/suite.py:84: ResourceWarning: unclosed file <_io.TextIOWrapper name=5 encoding='UTF-8'>
+  return self.run(*args, **kwds)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/suite.py:84: ResourceWarning: unclosed file <_io.TextIOWrapper name=6 encoding='UTF-8'>
+  return self.run(*args, **kwds)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/suite.py:84: ResourceWarning: unclosed file <_io.TextIOWrapper name=8 encoding='UTF-8'>
+  return self.run(*args, **kwds)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.076s
+
+OK
