@@ -42,18 +42,18 @@ class TestTopic6(unittest.TestCase):
         self.assertEqual(self.c.get_text(), "abX\\nYcd")
 
     def test_24_delete_newline_merges_lines(self):
-        self.c.set_text("abc\\ndef")
+        self.c.set_text("abc\ndef")
         self.c.delete(3, 1)
         self.assertEqual(self.c.get_text(), "abcdef")
         self.assertTrue(self.c.undo())
-        self.assertEqual(self.c.get_text(), "abc\\ndef")
+        self.assertEqual(self.c.get_text(), "abc\ndef")
 
     def test_25_replace_across_multiple_lines(self):
-        self.c.set_text("one\\ntwo\\nthree")
-        self.c.edit(2, 6, "X\\nY")
-        self.assertEqual(self.c.get_text(), "onX\\nYthree")
+        self.c.set_text("one\ntwo\nthree")
+        self.c.edit(2, 6, "X\nY")
+        self.assertEqual(self.c.get_text(), "onX\nYthree")
         self.assertTrue(self.c.undo())
-        self.assertEqual(self.c.get_text(), "one\\ntwo\\nthree")
+        self.assertEqual(self.c.get_text(), "one\ntwo\nthree")
 
     def test_26_unicode_edit_uses_utf8_byte_offsets(self):
         self.c.set_text("xin chào")
