@@ -105,7 +105,7 @@ class Core:
     def close(self):
         if self.proc.poll() is None:
             try:
-                self.proc.stdin.write("QUIT\\n")
+                self.proc.stdin.write("QUIT\n")
                 self.proc.stdin.flush()
                 self.proc.wait(timeout=3)
             except (BrokenPipeError, subprocess.TimeoutExpired):
